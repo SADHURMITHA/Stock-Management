@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    
+<div class="stockmanagement" id="stock">
+<div id="loginSection" class="card">
+        <h1>Stock Management:</h1>
+        <h2>Login Validation</h2>
+        <label>Username: <input type="text" id="username" /></label><br><br>
+        <label>Password: <input type="password" id="password" /></label><br><br>
+        <button onclick="login()">Login</button>
+        <p id="loginError" class="error"></p>
+    </div>
+</div>
+   
+
+    <div id="dashboard" class="hidden">
+        <div class="card">
+            <h2>Dashboard</h2>
+            <p>Total Products: <span id="totalProducts">0</span></p>
+        </div>
+
+    
+        <div class="card">
+            <h2>Add Product</h2>
+            <label>Product Name: <input type="text" id="productName"></label><br><br>
+            <label>Price: <input type="number" id="productPrice" ></label><br><br>
+            <label>Stock: <input type="number" id="productStock" ></label><br><br>
+            <label>Description: <input type="text" id="productDescription"></label><br><br>
+            <button onclick="addProduct()">Add Product</button>
+            <p id="productError" class="error"></p>
+        </div>
+
+     
+        <div class="card">
+            <h2>Product List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Stock</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody id="productTable"></tbody>
+            </table>
+        </div>
+    </div>
+
+
+
+
+    
+    
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
